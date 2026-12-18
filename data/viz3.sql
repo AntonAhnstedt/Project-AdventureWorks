@@ -1,6 +1,7 @@
 USE AdventureWorks2025
 
 SELECT
+    COUNT(DISTINCT soh.CustomerID) AS AntalKunder,
     SUM(sod.LineTotal) AS TotalFörsäljning,
     st.Name AS Region
 FROM Sales.SalesOrderDetail sod

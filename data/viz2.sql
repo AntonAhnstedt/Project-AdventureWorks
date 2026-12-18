@@ -2,7 +2,7 @@ USE AdventureWorks2025
 
 SELECT
     CONCAT(YEAR(soh.OrderDate), ' ', DATENAME(MONTH, soh.OrderDate)) AS Månad,
-    SUM(sod.LineTotal)/1000000 AS Försäljning
+    SUM(sod.LineTotal) AS Försäljning
 FROM Sales.SalesOrderDetail sod
 INNER JOIN Sales.SalesOrderHeader soh
     ON sod.SalesOrderID = soh.SalesOrderID

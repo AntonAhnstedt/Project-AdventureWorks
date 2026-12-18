@@ -1,6 +1,6 @@
 USE AdventureWorks2025
 
-SELECT pc.Name AS HuvudKategori, SUM(ss.Linetotal)/1000000 AS FörsäljningPerKategori
+SELECT pc.Name AS HuvudKategori, SUM(ss.Linetotal) AS FörsäljningPerKategori
 FROM Sales.SalesOrderDetail ss
 INNER JOIN Production.Product p
     ON ss.ProductId = p.ProductID
