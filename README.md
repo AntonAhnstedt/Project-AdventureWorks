@@ -16,5 +16,5 @@ För att köra projektet krävs:
 
 Lokal Anslutning:  
 • Server: SQL server-instansen  
-• Database: Databasens namn
+• Database: Databasens namn  
 • Driver: Installerad ODBC drivrutin
